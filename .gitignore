@@ -4,7 +4,16 @@
 Assembler/.~lock.Microcode.xlsx\#
 Logisim/.Shmerlard8.circ.autosave
 Control_logic_Programmer/.~lock.Microcode.xlsx\#
-/venv
+/venv/
 /Assembler/__pycache__
 /Assembler/__pycache__
 /Control_logic_Programmer/__pycache__
+*.xlsx#
+/Control_logic_Programmer/python/venv
+fp-info-cache
+*.kicad_sch-bak
+*.lck
+
+# KiCad
+gerber/
+*-backups/
